@@ -1,5 +1,5 @@
 # rybnikos
-Rybnikos je kvíz na moravskoslezské rybníky a popřípadě jezera.
+Rybnikos je kvíz na moravskoslezské rybníky a popřípadě jezera, např. v Ostravě, Bohumíně, Rychvaldě, Orlové, Karviné, atd.
 
 ## The Game Link
 🌐 https://lutynius.github.io/rybnikos/
