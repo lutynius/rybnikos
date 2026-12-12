@@ -489,7 +489,7 @@ TO_BE_ITERATED.push(VELKY_CIHELNAK);
 
 const HERMANICKY_RYBNIK = new Question("Co je tohle za RYBNÍK v Heřmanicích?",
     "images/hermanicky_rybnik.png", [
-        "hermanickyrybnik", "hermanickyrybník", "hermanickýrybnik", "hermanickýrybník", "heřmanickyrybnik", "heřmanickyrybník", "heřmanickýrybnik", "heřmanickýrybník", "hermanicky rybnik", "hermanicky rybník", "hermanický rybnik", "hermanický rybník", "heřmanicky rybnik", "heřmanicky rybník", "heřmanický rybnik", "heřmanický rybník"
+        "hermanickyrybnik", "hermanickyrybník", "hermanickýrybnik", "hermanickýrybník", "heřmanickyrybnik", "heřmanickyrybník", "heřmanickýrybnik", "heřmanickýrybník", "hermanicky rybnik", "hermanicky rybník", "hermanický rybnik", "hermanický rybník", "heřmanicky rybnik", "heřmanicky rybník", "heřmanický rybnik", "heřmanický rybník", "heřmanický", "hermanicky", "heřmanicky", "hermanický"
     ]
 );
 TO_BE_ITERATED.push(HERMANICKY_RYBNIK);
@@ -574,9 +574,9 @@ const ITERATED: Array<Question> = [];
 const BUNCH_OF_DASHES: string = "-------------------------------------------------------------------------------------------------------";
 
 const VERSION_1_0: string = `
-Verze 1.0 "Release" - sobota 10.12.2026
-    - sobota 10.12.2026
+Verze 1.0 "Release" - sobota 12.12.2026
     - vývoj začal pondělí 23.11.2026
+
     - Celkem 13 rybníků a jezer:
         - Heřmanický rybník
         - Záblatský rybník
@@ -589,6 +589,7 @@ Verze 1.0 "Release" - sobota 10.12.2026
         - Kdyně
         - Kozí Becirk
         - Panský stav
+
     - Celkem 10 barevných schémat:
         - Trikolóra
         - Triumvirát
@@ -600,8 +601,16 @@ Verze 1.0 "Release" - sobota 10.12.2026
         - Modernita
         - Archeita
         - Čajotria
+
     - Nastavený UPDATELOG.md
 
+    - Github:
+        - Přidal jsem 15 topiců:
+            - quiz, quiz-app, quizapp, quiz-game, quiz-application
+            - ostrava, orlova, rychvald, bohumin, karvina
+            - lake, lakes
+            - rybnik, rybniky
+            
 `;
 
 const LOG: string = VERSION_1_0;
